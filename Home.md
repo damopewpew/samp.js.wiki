@@ -19,6 +19,13 @@ print(var) - prints the object/string/variable to the log/console
 
 ***
 
+#### $script
+- **path** - The relative path of the main script e.g. js/gamemodes/
+- **filename** - The filename of the main script e.g. main.js
+- **fullpath** - The full path of the main script e.g. js/gamemodes/main.js
+
+***
+
 #### $server
 The $server object can set and get SA-MP server related functions and also intercepts events.
 - **on**(string:eventname, function:callback(...)) example `$server.on("PlayerConnect", function(player){ //do stuff });`
@@ -34,11 +41,6 @@ player.name = "Gerald" // Sets the players name
 player.pos // Returns the players postion { x, y, z }
 player.pos = {x:500,y:200,z:10} // Sets the players position
 ```
-***
-#### $script
-- **path** - The relative path of the main script e.g. js/gamemodes/
-- **filename** - The filename of the main script e.g. main.js
-- **fullpath** - The full path of the main script e.g. js/gamemodes/main.js
 
 ***
 
