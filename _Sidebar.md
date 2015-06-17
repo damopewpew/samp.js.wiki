@@ -1,8 +1,8 @@
 ##### Main Menu
 - Home
- - Global Variables/Functions
+ - [Global Variables/Functions]
   - Require/Include
-  - Script Loading
+  - [Working with Scripts](#working-with-scripts)
   - $server
   - $script
   - $players
