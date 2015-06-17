@@ -28,7 +28,9 @@ print(var) - prints the object/string/variable to the log/console
 
 #### $server
 The $server object can set and get SA-MP server related functions and also intercepts events.
-- **on**(string:eventname, function:callback(...)) example `$server.on("PlayerConnect", function(player){ //do stuff });`
+- **on**(string:eventname, function:callback(...)) <br>
+       `$server.on("PlayerConnect", function(player){ //do stuff });`
+- **fire** (string::eventname,arguments) - Fires a custom event
 
 #### $players
 
