@@ -1,7 +1,7 @@
 ##### Main Menu
 - Home
- - [Global Variables/Functions]
-  - Require/Include
+ - [Global Variables/Functions](#global-variables-and-functions)
+  - [Require/Include](#require-include)
   - [Working with Scripts](#working-with-scripts)
   - $server
   - $script
