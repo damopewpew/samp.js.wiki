@@ -27,10 +27,13 @@ The $server object can set and get SA-MP server related functions and also inter
 
 ##### player object
 All SA-MP events which normally have a playerid will send a player object instead. This is a convenience object with many simple functions
-`
+```
+player.id // Gets the players id
 player.name // Gets the players name
-player.name = "Gerald" 
-`
+player.name = "Gerald" // Sets the players name 
+player.pos // Returns the players postion { x, y, z }
+player.pos = {x:500,y:200,z:10} // Sets the players position
+```
 ***
 #### $script
 - **path** - The relative path of the main script e.g. js/gamemodes/
