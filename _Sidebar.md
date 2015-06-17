@@ -1,9 +1,15 @@
 ##### Main Menu
 - Home
-  - Global Functions
+ - Global Variables/Functions
   - Require/Include
   - Script Loading
   - $server
   - $script
   - $players
     - player
+- V8 Engine
+  - ES6
+    - Template Strings
+    - Hidden Functions
+    - Classes
+    - scoped variables
