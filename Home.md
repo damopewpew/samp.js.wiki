@@ -1,5 +1,3 @@
-# samp.js - JavaScript for SA-MP Wiki
-
 
 ## Global Variables, Modules and Functions
 print(var) - prints the object/string/variable to the log/console
