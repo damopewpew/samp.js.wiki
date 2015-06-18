@@ -1,4 +1,5 @@
 ##### Main Menu
+- Building
 - Home
  - [Global Variables/Functions](#global-variables-modules-and-functions)
   - [Include/Require](#includerequire)
