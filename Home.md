@@ -32,6 +32,9 @@ The $server object can set and get SA-MP server related functions and also inter
        `$server.on("PlayerConnect", function(player){ //do stuff });`
 - **fire** (string::eventname,arguments) - Fires a custom event
 
+- **memory.heap()** Gets the javascript heap size in MB for the current script
+- **memory.current()** Gets the samp-server's current memory usage in MB
+- **memory.peak()** Gets the samp-servers peak memory usage in MB
 #### $players
 
 ##### player object
